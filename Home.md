@@ -1,8 +1,3 @@
-Welcome to the ArcadeConfig wiki!
-
-
-
-sudo apt install qbittorrent
 
 # ArcadeConfig  
 
@@ -74,7 +69,7 @@ Add these files to the direcory below.
 
 >  \etc\emulationstation\themes
 
-### PIXEL Desktop
+# PIXEL Desktop
 
 After the PIXEL desktop has been instaled the following  
 are recomended applications:  
