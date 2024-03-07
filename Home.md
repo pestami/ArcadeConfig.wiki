@@ -1,43 +1,11 @@
 
 # ArcadeConfig  
 
-Collection of scripts and config files for arcade  
+Collection of customized scripts and config files for retropie.
 
 ## USB Game Drive  
-The USB drive must have a Label set to:
-
->  ROM_EXTRA
-
-It must contain the folders:  
-
-- BIOS  
-- collections  
-- downloaded_images  
-- gameslists  
-- roms
-
-The contents of these folders are identical to  
-the corresponding folders in the retropie folders:  
-
-- /home/pi/RetroPie/BIOS  
-- /opt/retropie/configs/all/emulationstation/collections  
-- /opt/retropie/configs/all/emulationstation/downloaded_images  
-- /home/$USER/.emulationstation/gamelists  
-- /home/$USER/RetroPie/roms  
-
-## Map USB Game Drive
-
-Add these files:  
-
-- autostart.sh  
-- mount_roms_extra_gamelists_artwork.sh  
-
- to the direcory below.  
-
-> \opt\retropie\configs
-
-This scripts will ensure that the USB is mapped to the
-folders on retropie.
+Instructions and scripts are offered.
+These enable retropie to run its rom's from a USB stick.
 
 ## Game Collections  
 
@@ -55,34 +23,15 @@ folders on retropie.
  * custom-SYSTEMTEST-KEYBOARD.cfg  
  * custom-Tanks.cfg  
 
-Add these collections to directory:  
-
-> \home\pi\emulationstation\collections
-
-
-## MAME System Logo displayed Correctly
-
-Add these files to the direcory below.
-
- es_systems.cfg
-
-
->  \etc\emulationstation\themes
 
 # PIXEL Desktop
 
-After the PIXEL desktop has been instaled the following  
-are recomended applications:  
+After the PIXEL desktop has been installed the following  
+are recommended applications:  
 
-## qjoypad:
-sudo apt-get update -y  
-sudo apt-get install -y qjoypad  
-
-## jstest:
-sudo apt-get install jstest-gtk  
-
-## bit torrent:
-sudo apt install qbittorrent
+1. qjoypad
+2. jstest 
+3. qbittorrent
 
 
 
