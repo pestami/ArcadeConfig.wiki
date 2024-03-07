@@ -86,6 +86,9 @@ sudo apt-get install -y qjoypad
 ### jstest:
 sudo apt-get install jstest-gtk  
 
+### bit torrent:
+sudo apt install qbittorrent
+
 
 
 
