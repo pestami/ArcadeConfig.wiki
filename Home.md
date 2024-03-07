@@ -1,13 +1,16 @@
 
 # ArcadeConfig  
 
-Collection of customized scripts and config files for retropie.
+Collection of customized scripts and config files for retropie.  
 
 ## USB Game Drive  
-Instructions and scripts are offered.
-These enable retropie to run its rom's from a USB stick.
+Instructions and scripts are offered.  
+These enable retropie to run its rom's from a USB stick.  
 
 ## Game Collections  
+
+These collections are subjective preferences and can be 
+modified for individual preference.
 
  * custom-Golden80s.cfg  
  * custom-Hits 70s.cfg  
