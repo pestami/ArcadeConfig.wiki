@@ -74,19 +74,19 @@ Add these files to the direcory below.
 
 >  \etc\emulationstation\themes
 
-## PIXEL Desktop
+### PIXEL Desktop
 
 After the PIXEL desktop has been instaled the following  
 are recomended applications:  
 
-### qjoypad:
+## qjoypad:
 sudo apt-get update -y  
 sudo apt-get install -y qjoypad  
 
-### jstest:
+## jstest:
 sudo apt-get install jstest-gtk  
 
-### bit torrent:
+## bit torrent:
 sudo apt install qbittorrent
 
 
